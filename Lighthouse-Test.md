@@ -29,8 +29,6 @@ resultaat: 40
    - afbeeldingen zijn niet de juiste grootte.
 * Reduce unused JavaScript: 
    - wordt js ingeladen niet nodig is. 
-
-**waarschuwingen**
 * Image elements do not have explicit width and height:
    - afbeeldingen hebben geen height of width meegegeven. 
 * Minify JavaScript:
@@ -45,6 +43,12 @@ resultaat: 40
    - moderne browsers laden onnodige oude JavaScript-code.
 * Avoid enormous network payloads:
    - website verzend te veel data naar de gebruiker.
+* Avoid long main-thread tasks:
+   - js doet te veel op de hoofdinhoud (20)
+* Avoids an excessive DOM size:
+- is te veel 
+
+**geslaagd**
 
 
 ### Desktop 
@@ -53,9 +57,6 @@ resultaat: 54
 
 <img width="740" alt="lighthouse test mobile" src="https://github.com/user-attachments/assets/b064e37d-d28c-4c8a-9357-79ea0148fb8e" />
 
-<img width="547" alt="desktop problemen" src="https://github.com/user-attachments/assets/38091f91-f166-46f0-acfb-7ea671182afd" />
-
-<img width="548" alt="desktop waarschuwingen" src="https://github.com/user-attachments/assets/b8b4357f-a753-4484-bf14-756752115a0b" />
 
 
 
