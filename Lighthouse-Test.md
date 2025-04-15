@@ -49,15 +49,44 @@ resultaat: 40
    - is te veel 
 
 **geslaagd**
+* Minify CSS:
+   - css is klein.
+* Efficiently encode images:
+   - afbeeldingen goed klein voor de website.
+* Avoid multiple page redirects:
+   - pagina laad meteen goed.
+* Use video formats for animated content:
+   - video wordt goed gebruik gemaakt op de goede manier.
+* Remove duplicate modules in JavaScript bundles:
+   - js bevat geen dubbele code. 
+* Preload largest contentful paint image:
+   - belangrijkste afbeelding wordt klaargezet om te laden.
+* Largest contentful paint image was not lazily loaded:
+   - is niet langzaam geladen de belangrijkste afbeelding. 
+* Uses passive listeners to improve scrolling performance:
+   - pagina scrollt goed.
+* Avoids document.write():
+   - geen document.write() gebruikt.
+* Has a <meta name="viewport"> tag with width or initial-scale:
+   - website is goed gemaakt voor mobile. 
+* Page didn't prevent back-forward cache restoration:
+   - pagina laad snel als je terug of vooruit je browser wil. 
 
 
 ### Desktop 
 
-resultaat: 54
+resultaat: 70
 
-<img width="740" alt="lighthouse test mobile" src="https://github.com/user-attachments/assets/b064e37d-d28c-4c8a-9357-79ea0148fb8e" />
+<img width="740" alt="lighthouse test desktop" src="https://github.com/user-attachments/assets/6eb98fa6-4200-40d0-af22-2db4b8d7378b" />
 
 
+###  verschillen
+
+Het verschil in de score is best wel veel voor mobile 40 en voor desktop 70. 
+De grooste verschillen zijn:
+* op desktop gebruikt die minder verouderde afbeeldingsformaten. 
+* de afbeeldingen zijn op desktop betere grootte dan op mobile. 
+* op mobile blokkeert die veel meer dan op desktop. 
 
 
 
