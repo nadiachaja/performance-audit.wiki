@@ -46,7 +46,7 @@ resultaat: 40
 * Avoid long main-thread tasks:
    - js doet te veel op de hoofdinhoud (20)
 * Avoids an excessive DOM size:
-- is te veel 
+   - is te veel 
 
 **geslaagd**
 
