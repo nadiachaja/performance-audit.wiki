@@ -1,5 +1,6 @@
 ### Waterfall uitzicht
 
-<img width="946" alt="webpagetest waterfall uitzicht" src="https://github.com/user-attachments/assets/f5913ec4-1d3a-4953-841a-7ccfa52ee9aa" />
+<img width="933" alt="webpagetest waterfall uitzicht" src="https://github.com/user-attachments/assets/7d07f6a7-a60b-4e94-b84c-824590c7ba71" />
+
 
 ### performance problemen
