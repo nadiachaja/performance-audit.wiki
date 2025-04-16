@@ -4,3 +4,6 @@
 
 
 ### performance problemen
+* Het font laad langzaam. Als de pagina tevoorschijn komt is nog niet alles goed. 
+* Render Blocking Status van een css bestand. Zo kan niet alle css te zien zijn. 
+
