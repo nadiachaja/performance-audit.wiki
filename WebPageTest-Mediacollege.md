@@ -6,7 +6,7 @@
 ### performance problemen
 * Het font laad langzaam. Als de pagina tevoorschijn komt is nog niet alles goed. 
 * Render Blocking Status van een css bestand. Zo kan niet alle css te zien zijn.
-Regel 34 geeft een error 4xx+ response. 
+* Regel 34 geeft een error 4xx+ response. 
 
 
 
